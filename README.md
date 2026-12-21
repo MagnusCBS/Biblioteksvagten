@@ -4,9 +4,13 @@
 
 Du har vagten på CBS Bibliotek. Hjælp de studerende ved skranken, lån skabsnøgler ud, og få låste bordskabe til at virke igen. Når du hører nogen knase, kan du følge lydpilen og snige dig hen til den rigtige plads.
 
+## Adgang
+
+Indtast den fælles adgangskode, vælg **Lås op** og derefter **Start vagt**. Koden skelner mellem store og små bogstaver. Du skal indtaste den igen, når du genindlæser siden.
+
 ## Spil offline
 
-Hent [index.html](./index.html) med **Download raw file**, åbn filen i din browser og vælg **Start vagt**. Hele version 5 ligger i filen, så du kan spille offline.
+Hent [index.html](./index.html) med **Download raw file** og åbn filen i en nyere browser. Offlineversionen bruger samme kode.
 
 ## Styring
 
