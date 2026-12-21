@@ -1,8 +1,10 @@
 # Biblioteksvagten
 
+**[Spil Biblioteksvagten i browseren](https://magnuscbs.github.io/Biblioteksvagten/)**
+
 Du har vagten på CBS Bibliotek. Hjælp de studerende ved skranken, lån skabsnøgler ud, og få låste bordskabe til at virke igen. Når du hører nogen knase, kan du følge lydpilen og snige dig hen til den rigtige plads.
 
-## Start spillet
+## Spil offline
 
 Hent [index.html](./index.html) med **Download raw file**, åbn filen i din browser og vælg **Start vagt**. Hele version 5 ligger i filen, så du kan spille offline.
 
